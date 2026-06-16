@@ -5,11 +5,9 @@ A notebook-based project for predicting Chicago taxi trip fares using BigQuery d
 ## Repository structure
 
 - `notebooks/`
-  - `01-work.ipynb` — exploratory analysis, data profiling, and preprocessing experimentation.
-  - `02-final-version.ipynb` — final model training pipeline and Gradio prediction app.
+  - `01-exploratory-analysis.ipynb` — exploratory analysis, data profiling, and preprocessing experimentation.
+  - `02-final-model.ipynb` — final model training pipeline and Gradio prediction app.
 - `requirements.txt` — Python dependencies for local setup.
-- `.gitignore` — common Python and notebook ignores.
-- `LICENSE` — MIT license.
 
 ## Setup
 
